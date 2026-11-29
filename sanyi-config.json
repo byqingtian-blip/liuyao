@@ -33,7 +33,7 @@
     "versionCode": 7,
     "versionName": "2.5",
     "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5.apk",
-    "sha256": "3bf0981d090a382d9ba0253019464cf97681a5bf0ecd74a6583797f2eb105f64",
-    "changelog": "① 下载显示进度条 ② 校验包完整性，杜绝“安装包无效” ③ 仓库已预填，点侧边栏“在线更新”直接下载"
+    "sha256": "d63ed15ceac7ad6ffb701b3febcbc8678f25171abf7249d1ccab0fae9c12af92",
+    "changelog": "① 下载显示进度条 ② 断点续传+自动重试+完整性校验（sha256） ③ 仓库已预填，侧边栏“在线更新”直接下载"
   }
 }
