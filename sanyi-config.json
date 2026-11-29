@@ -32,12 +32,12 @@
   "update": {
     "versionCode": 7,
     "versionName": "2.5",
-    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5_98826fd5c74e.apk",
+    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5_e11bef7a46a0.apk",
     "apkUrls": [
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.5_98826fd5c74e.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5_98826fd5c74e.apk"
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.5_e11bef7a46a0.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5_e11bef7a46a0.apk"
     ],
-    "sha256": "98826fd5c74ef741312b5bc499c050c401e637bb2fcbbbe2163199f36e022133",
-    "changelog": "① 下载进度条 ② 断点续传+多源自动切换 ③ 线路太慢自动换源 ④ sha256 校验，杜绝安装包无效"
+    "sha256": "e11bef7a46a035f7c7a3e68c50fc3c3fe681945cb85639a53a3169c0864e1689",
+    "changelog": "① 下载进度条 ② 断点续传+三源自动切换 ③ 线路太慢自动换源 ④ sha256 校验 ⑤ 修复安装授权"
   }
 }
