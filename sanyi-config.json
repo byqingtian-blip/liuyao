@@ -32,13 +32,13 @@
   "update": {
     "versionCode": 13,
     "versionName": "3.1",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_a920cbe565f3.apk",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_bc53179fb27f.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_a920cbe565f3.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_a920cbe565f3.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.1_a920cbe565f3.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_bc53179fb27f.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_bc53179fb27f.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.1_bc53179fb27f.apk"
     ],
-    "sha256": "a920cbe565f3d1097cc5309c4c81f3c550365051583e49f3c5329ac01d71f36c",
+    "sha256": "bc53179fb27ffbeb89b0944c3b52707e6168d1fcfb5cfb3590e0b416ca9021c1",
     "changelog": "接入卦例检索：AI 回答时参照《增删卜易》同类卦例，并在结果下方列出参考了哪几条"
   }
 }
