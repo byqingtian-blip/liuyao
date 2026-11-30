@@ -30,14 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 11,
-    "versionName": "2.9",
-    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.9_27fcbc84eb92.apk",
+    "versionCode": 12,
+    "versionName": "3.0",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.0_5dba7aa3b755.apk",
     "apkUrls": [
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.9_27fcbc84eb92.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.9_27fcbc84eb92.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.0_5dba7aa3b755.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.0_5dba7aa3b755.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.0_5dba7aa3b755.apk"
     ],
-    "sha256": "27fcbc84eb92b8b4a1f4ba918e54031e5b34fed8d9b07d51daf4ff4bf3683910",
-    "changelog": "特殊局标注涉及哪几爻·角色·助还是阻；AI 支持继续追问（多轮对话）"
+    "sha256": "5dba7aa3b75526ac7b032a99594b7283926586d8f23d262dfefa95762bd053ea",
+    "changelog": "配置读取多源容错，不翻墙也能检查更新；下载优先走国内可用线路"
   }
 }
