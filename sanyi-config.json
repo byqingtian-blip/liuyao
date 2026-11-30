@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 12,
-    "versionName": "3.0",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.0_5dba7aa3b755.apk",
+    "versionCode": 13,
+    "versionName": "3.1",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_a920cbe565f3.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.0_5dba7aa3b755.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.0_5dba7aa3b755.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.0_5dba7aa3b755.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_a920cbe565f3.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_a920cbe565f3.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.1_a920cbe565f3.apk"
     ],
-    "sha256": "5dba7aa3b75526ac7b032a99594b7283926586d8f23d262dfefa95762bd053ea",
-    "changelog": "配置读取多源容错，不翻墙也能检查更新；下载优先走国内可用线路"
+    "sha256": "a920cbe565f3d1097cc5309c4c81f3c550365051583e49f3c5329ac01d71f36c",
+    "changelog": "接入卦例检索：AI 回答时参照《增删卜易》同类卦例，并在结果下方列出参考了哪几条"
   }
 }
