@@ -30,14 +30,14 @@
     }
   ],
   "update": {
-    "versionCode": 10,
-    "versionName": "2.8",
-    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.8_013021b5e736.apk",
+    "versionCode": 11,
+    "versionName": "2.9",
+    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.9_27fcbc84eb92.apk",
     "apkUrls": [
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.8_013021b5e736.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.8_013021b5e736.apk"
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.9_27fcbc84eb92.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.9_27fcbc84eb92.apk"
     ],
-    "sha256": "013021b5e736a63cd0c80ea8127b2eb40e7a63e20057453e16b1e28fe681dc9d",
-    "changelog": "内核纳入三会/半合/六合/三刑/六害/六破/伏吟/反吟，AI 报文同步；内核卡片支持前女友/前男友"
+    "sha256": "27fcbc84eb92b8b4a1f4ba918e54031e5b34fed8d9b07d51daf4ff4bf3683910",
+    "changelog": "特殊局标注涉及哪几爻·角色·助还是阻；AI 支持继续追问（多轮对话）"
   }
 }
