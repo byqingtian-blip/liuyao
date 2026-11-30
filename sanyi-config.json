@@ -30,14 +30,14 @@
     }
   ],
   "update": {
-    "versionCode": 7,
-    "versionName": "2.5",
-    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5_aeeeb5909006.apk",
+    "versionCode": 8,
+    "versionName": "2.6",
+    "apkUrl": "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.6_81f9a1711a0e.apk",
     "apkUrls": [
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.5_aeeeb5909006.apk",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.5_aeeeb5909006.apk"
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_2.6_81f9a1711a0e.apk",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_2.6_81f9a1711a0e.apk"
     ],
-    "sha256": "aeeeb5909006acba4004efa09eb50c7527e6a10a93978d6060400a62bbbdb709",
-    "changelog": "① 进度条 ② 断点续传+三源切换+慢速换源 ③ sha256 校验 ④ 修复安装授权 ⑤ 配置读取绕开 CDN 缓存"
+    "sha256": "81f9a1711a0e35256c521e6a5f58fe2840ec2bebbfcb8a970ac885732545e7d8",
+    "changelog": "六爻页直接显示特殊格局：三合/三会/半合/六合/三刑/六害/六破 + 伏吟/反吟"
   }
 }
