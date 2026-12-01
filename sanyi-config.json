@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 29,
-    "versionName": "4.7",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.7_cc7e5be44bfa.apk",
+    "versionCode": 30,
+    "versionName": "4.8",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.8_ee100bd87aeb.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.7_cc7e5be44bfa.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.7_cc7e5be44bfa.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.7_cc7e5be44bfa.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.8_ee100bd87aeb.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.8_ee100bd87aeb.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.8_ee100bd87aeb.apk"
     ],
-    "sha256": "cc7e5be44bfaca5daa755116411fab516577e24d7dc4306496104054844e0143",
-    "changelog": "修复会诊报错弹窗（guaText 未定义）；删除 3D专家按钮；新增「关闭思考」档，解卦大幅提速"
+    "sha256": "ee100bd87aebc184052286ef27876b9da2d06121c3cebd7ac911e6d7c1b73e65",
+    "changelog": "知识库拉取 404 给出人话提示；解卦等待时新增「取消本次解卦」按钮"
   }
 }
