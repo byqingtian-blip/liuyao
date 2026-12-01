@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 21,
-    "versionName": "3.9",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.9_451895bc1732.apk",
+    "versionCode": 22,
+    "versionName": "4.0",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.0_8553ac41ad9f.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.9_451895bc1732.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.9_451895bc1732.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.9_451895bc1732.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.0_8553ac41ad9f.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.0_8553ac41ad9f.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.0_8553ac41ad9f.apk"
     ],
-    "sha256": "451895bc17327f5725974820342314b57aedb2549656a9ae1d541d5b9994e245",
-    "changelog": "本地知识库：断对/断错都是案例，解卦自动检索；断错可一键提炼成经验条"
+    "sha256": "8553ac41ad9fb88807c7d92a03623a0b44181cbd3e98ce6050d2a0609e32ac40",
+    "changelog": "卦历里可逐条补存知识库（断对/断错/待验证）+ 知识库可上传/拉取到云端"
   }
 }
