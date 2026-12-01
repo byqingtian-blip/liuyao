@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 34,
-    "versionName": "5.2",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.2_04d851dcec7e.apk",
+    "versionCode": 35,
+    "versionName": "5.3",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.3_dd3fdb7519cb.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.2_04d851dcec7e.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.2_04d851dcec7e.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.2_04d851dcec7e.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.3_dd3fdb7519cb.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.3_dd3fdb7519cb.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.3_dd3fdb7519cb.apk"
     ],
-    "sha256": "04d851dcec7e6688e7ca603512b688f5a48f286d9c3944ab36a22e6057689ead",
-    "changelog": "彻底关掉思考（换新设置键，清除历史遗留的low）；解卦失败/成功自动写诊断日志到下载目录"
+    "sha256": "dd3fdb7519cbd5dbb397c71bae159bc994b9b3c6e6acd7280ea75ecdf58c6550",
+    "changelog": "解卦安全看门狗：超时+30秒强制复位界面，绝不再无限转圈；彻底关思考（新设置键）"
   }
 }
