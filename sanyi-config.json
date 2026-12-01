@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 17,
-    "versionName": "3.5",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.5_ac9049c821f0.apk",
+    "versionCode": 18,
+    "versionName": "3.6",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.6_4fe0f200860b.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.5_ac9049c821f0.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.5_ac9049c821f0.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.5_ac9049c821f0.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.6_4fe0f200860b.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.6_4fe0f200860b.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.6_4fe0f200860b.apk"
     ],
-    "sha256": "ac9049c821f0d07e70aa30cd53bc394a94709d01202aa9c7f415a85dba6d3578",
-    "changelog": "会诊也带上你的自有规则；明确「内核结论 > 用户规则」的优先级，避免两套打架"
+    "sha256": "4fe0f200860bacc205ccb4ddd65960a63d72fd09af4883611c1ec82704d7d2fe",
+    "changelog": "AI 不再收到算好的结论：只给卦象事实/病药/判据，结论由 AI 自己下；新增规则体检工具"
   }
 }
