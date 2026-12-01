@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 25,
-    "versionName": "4.3",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.3_930124debeab.apk",
+    "versionCode": 26,
+    "versionName": "4.4",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.4_62d8d45d1e9c.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.3_930124debeab.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.3_930124debeab.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.3_930124debeab.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.4_62d8d45d1e9c.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.4_62d8d45d1e9c.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.4_62d8d45d1e9c.apk"
     ],
-    "sha256": "930124debeabc4e350a9e53b21cf699746c0492bb8e56fc6620d09135ac53850",
-    "changelog": "智谱诊断模型选项按实测更新：glm-4-flash / glm-4-flash-250414 免费可用，4.5 系列需余额"
+    "sha256": "62d8d45d1e9cd54857c7f5708e88aa5839ad2edb815d534723bfdc718415d3c8",
+    "changelog": "修复：会诊后无法存档；超时设置需重启才生效（改为即时生效、默认120秒）；智谱空返回给出诊断信息"
   }
 }
