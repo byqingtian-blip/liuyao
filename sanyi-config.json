@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 33,
-    "versionName": "5.1",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.1_b09aeec31c4c.apk",
+    "versionCode": 34,
+    "versionName": "5.2",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.2_04d851dcec7e.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.1_b09aeec31c4c.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.1_b09aeec31c4c.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.1_b09aeec31c4c.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.2_04d851dcec7e.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.2_04d851dcec7e.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.2_04d851dcec7e.apk"
     ],
-    "sha256": "b09aeec31c4ce6337b54b800e108a7194a368cae3a2f17474fb09ec5016a7b0e",
-    "changelog": "原生线程池改按需扩容（卡住不再堵死后续请求）；等待时显示思考开关状态；关思考时额度收到3072提速"
+    "sha256": "04d851dcec7e6688e7ca603512b688f5a48f286d9c3944ab36a22e6057689ead",
+    "changelog": "彻底关掉思考（换新设置键，清除历史遗留的low）；解卦失败/成功自动写诊断日志到下载目录"
   }
 }
