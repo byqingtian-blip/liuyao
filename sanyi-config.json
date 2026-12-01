@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 20,
-    "versionName": "3.8",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.8_49a0129f9ab0.apk",
+    "versionCode": 21,
+    "versionName": "3.9",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.9_451895bc1732.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.8_49a0129f9ab0.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.8_49a0129f9ab0.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.8_49a0129f9ab0.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.9_451895bc1732.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.9_451895bc1732.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.9_451895bc1732.apk"
     ],
-    "sha256": "49a0129f9ab00487e4359a71ac4037eed433a2a0f2460a953407fe9ca4c3c325",
-    "changelog": "判卦权限可设（严格/可反对须举证）；会诊升级为四轮辩论+合议庭定案；新增错误学习闭环"
+    "sha256": "451895bc17327f5725974820342314b57aedb2549656a9ae1d541d5b9994e245",
+    "changelog": "本地知识库：断对/断错都是案例，解卦自动检索；断错可一键提炼成经验条"
   }
 }
