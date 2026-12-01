@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 22,
-    "versionName": "4.0",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.0_8553ac41ad9f.apk",
+    "versionCode": 23,
+    "versionName": "4.1",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.1_fab623141933.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.0_8553ac41ad9f.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.0_8553ac41ad9f.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.0_8553ac41ad9f.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.1_fab623141933.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.1_fab623141933.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.1_fab623141933.apk"
     ],
-    "sha256": "8553ac41ad9fb88807c7d92a03623a0b44181cbd3e98ce6050d2a0609e32ac40",
-    "changelog": "卦历里可逐条补存知识库（断对/断错/待验证）+ 知识库可上传/拉取到云端"
+    "sha256": "fab623141933bb342bf61815b4a5d2355898ffdf892a40f0478845b0df8f41de",
+    "changelog": "新增 AI 人设（可编辑，只管口吻与思路）；案例使用三步法（比对→取舍→自己下结论），防照抄"
   }
 }
