@@ -32,13 +32,13 @@
   "update": {
     "versionCode": 37,
     "versionName": "5.5",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.5_741bff27393b.apk",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.5_755e1af6ee5e.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.5_741bff27393b.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.5_741bff27393b.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.5_741bff27393b.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.5_755e1af6ee5e.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.5_755e1af6ee5e.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.5_755e1af6ee5e.apk"
     ],
-    "sha256": "741bff27393b1edf59497f019d315462888b49be618299ee70881785ee2faddf",
+    "sha256": "755e1af6ee5e5ae244bd2829c10d4d165aed9499cd257b8883a39cf9d60b91c0",
     "changelog": "换新模型键：清除历史遗留的 v4-flash（该模型在部分账号上会无限挂起），默认回到实测可用的 deepseek-flash"
   }
 }
