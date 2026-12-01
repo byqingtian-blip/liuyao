@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 28,
-    "versionName": "4.6",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.6_6be353cd9eec.apk",
+    "versionCode": 29,
+    "versionName": "4.7",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.7_cc7e5be44bfa.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.6_6be353cd9eec.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.6_6be353cd9eec.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.6_6be353cd9eec.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.7_cc7e5be44bfa.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.7_cc7e5be44bfa.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.7_cc7e5be44bfa.apk"
     ],
-    "sha256": "6be353cd9eec5a09c839ca923c6747ffce0b48d4c0cc757261bf25c4b55b6584",
-    "changelog": "接入智谱 glm-5.3-flash/5.3/5.4；修复智谱思考模型正文为空（不传thinking+额度保底+自动加倍重试）；主模型可选智谱"
+    "sha256": "cc7e5be44bfaca5daa755116411fab516577e24d7dc4306496104054844e0143",
+    "changelog": "修复会诊报错弹窗（guaText 未定义）；删除 3D专家按钮；新增「关闭思考」档，解卦大幅提速"
   }
 }
