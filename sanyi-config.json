@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 30,
-    "versionName": "4.8",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.8_ee100bd87aeb.apk",
+    "versionCode": 31,
+    "versionName": "4.9",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.9_106f4691dd56.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.8_ee100bd87aeb.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.8_ee100bd87aeb.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.8_ee100bd87aeb.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.9_106f4691dd56.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.9_106f4691dd56.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.9_106f4691dd56.apk"
     ],
-    "sha256": "ee100bd87aebc184052286ef27876b9da2d06121c3cebd7ac911e6d7c1b73e65",
-    "changelog": "知识库拉取 404 给出人话提示；解卦等待时新增「取消本次解卦」按钮"
+    "sha256": "106f4691dd56350a052adaa646327f10dde26e24786492de177d91fe033a4cf5",
+    "changelog": "修复会诊输出模型内心独白（英文思考过程）的问题；会诊强制关思考；足球问事改用专用口径（世=主队/应=客队）"
   }
 }
