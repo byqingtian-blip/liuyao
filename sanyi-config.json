@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 35,
-    "versionName": "5.3",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.3_dd3fdb7519cb.apk",
+    "versionCode": 36,
+    "versionName": "5.4",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.4_06472d4ebd28.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.3_dd3fdb7519cb.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.3_dd3fdb7519cb.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.3_dd3fdb7519cb.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.4_06472d4ebd28.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.4_06472d4ebd28.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.4_06472d4ebd28.apk"
     ],
-    "sha256": "dd3fdb7519cbd5dbb397c71bae159bc994b9b3c6e6acd7280ea75ecdf58c6550",
-    "changelog": "解卦安全看门狗：超时+30秒强制复位界面，绝不再无限转圈；彻底关思考（新设置键）"
+    "sha256": "06472d4ebd280d1509ca350efaf6872659877cc991a70e9208aaab4e23896eba",
+    "changelog": "显式禁用思考（与测试连接一致）；每次解卦开始就写诊断日志"
   }
 }
