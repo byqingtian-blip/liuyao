@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 15,
-    "versionName": "3.3",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.3_693416ac61dc.apk",
+    "versionCode": 16,
+    "versionName": "3.4",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.4_672ed0a0aa2e.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.3_693416ac61dc.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.3_693416ac61dc.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.3_693416ac61dc.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.4_672ed0a0aa2e.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.4_672ed0a0aa2e.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.4_672ed0a0aa2e.apk"
     ],
-    "sha256": "693416ac61dc827f3107a4b968607b9fc2b826b70c347c8652ae34768b1cc95f",
-    "changelog": "问题识别改为 AI 优先：AI 自己判断问的是什么事、该看哪一爻，规则只作兜底；界面显示 AI 的理解"
+    "sha256": "672ed0a0aa2ed11ae2911eedc84cf87958f846fa1977077a4a70182417ae9949",
+    "changelog": "多模型会诊（找茬→断案→总结）；接入智谱 GLM（诊断可走免费模型）；原生通道放行智谱域名"
   }
 }
