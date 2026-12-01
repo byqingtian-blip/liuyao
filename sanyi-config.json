@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 31,
-    "versionName": "4.9",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.9_106f4691dd56.apk",
+    "versionCode": 32,
+    "versionName": "5.0",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.0_92102cf10a27.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.9_106f4691dd56.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.9_106f4691dd56.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.9_106f4691dd56.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.0_92102cf10a27.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_5.0_92102cf10a27.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_5.0_92102cf10a27.apk"
     ],
-    "sha256": "106f4691dd56350a052adaa646327f10dde26e24786492de177d91fe033a4cf5",
-    "changelog": "修复会诊输出模型内心独白（英文思考过程）的问题；会诊强制关思考；足球问事改用专用口径（世=主队/应=客队）"
+    "sha256": "92102cf10a271dfab9bc02ce99547d1b7b103b1b4aa7671f61272d6cfa7d2e51",
+    "changelog": "修复专业问事超时：原生层读超时 180→600 秒（长文不再被中途掐死）；JS 默认超时 240"
   }
 }
