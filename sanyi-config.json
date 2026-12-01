@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 24,
-    "versionName": "4.2",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.2_ee36886d17bd.apk",
+    "versionCode": 25,
+    "versionName": "4.3",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.3_930124debeab.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.2_ee36886d17bd.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.2_ee36886d17bd.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.2_ee36886d17bd.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.3_930124debeab.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.3_930124debeab.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.3_930124debeab.apk"
     ],
-    "sha256": "ee36886d17bd628833c00c01cf05a667f616ded2a10af4ae2e97f1a9ac7ef0c7",
-    "changelog": "修复「模型返回空」：思考模式吃光 token 时自动关思考重试；设置里新增「测试连接」诊断按钮"
+    "sha256": "930124debeabc4e350a9e53b21cf699746c0492bb8e56fc6620d09135ac53850",
+    "changelog": "智谱诊断模型选项按实测更新：glm-4-flash / glm-4-flash-250414 免费可用，4.5 系列需余额"
   }
 }
