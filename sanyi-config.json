@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 27,
-    "versionName": "4.5",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.5_b4d4faedf173.apk",
+    "versionCode": 28,
+    "versionName": "4.6",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.6_6be353cd9eec.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.5_b4d4faedf173.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.5_b4d4faedf173.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.5_b4d4faedf173.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.6_6be353cd9eec.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.6_6be353cd9eec.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.6_6be353cd9eec.apk"
     ],
-    "sha256": "b4d4faedf173301e6543f511cc6aebb4fc87077573b17008071dff928c2e1dfd",
-    "changelog": "会诊改为双模型互备（智谱/DeepSeek 任一失败自动切换）；超时会诊放宽到 120~180 秒"
+    "sha256": "6be353cd9eec5a09c839ca923c6747ffce0b48d4c0cc757261bf25c4b55b6584",
+    "changelog": "接入智谱 glm-5.3-flash/5.3/5.4；修复智谱思考模型正文为空（不传thinking+额度保底+自动加倍重试）；主模型可选智谱"
   }
 }
