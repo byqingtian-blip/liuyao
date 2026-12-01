@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 23,
-    "versionName": "4.1",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.1_fab623141933.apk",
+    "versionCode": 24,
+    "versionName": "4.2",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.2_ee36886d17bd.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.1_fab623141933.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.1_fab623141933.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.1_fab623141933.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.2_ee36886d17bd.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.2_ee36886d17bd.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.2_ee36886d17bd.apk"
     ],
-    "sha256": "fab623141933bb342bf61815b4a5d2355898ffdf892a40f0478845b0df8f41de",
-    "changelog": "新增 AI 人设（可编辑，只管口吻与思路）；案例使用三步法（比对→取舍→自己下结论），防照抄"
+    "sha256": "ee36886d17bd628833c00c01cf05a667f616ded2a10af4ae2e97f1a9ac7ef0c7",
+    "changelog": "修复「模型返回空」：思考模式吃光 token 时自动关思考重试；设置里新增「测试连接」诊断按钮"
   }
 }
