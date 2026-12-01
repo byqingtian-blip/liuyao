@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 14,
-    "versionName": "3.2",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.2_0f90c875b831.apk",
+    "versionCode": 15,
+    "versionName": "3.3",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.3_693416ac61dc.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.2_0f90c875b831.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.2_0f90c875b831.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.2_0f90c875b831.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.3_693416ac61dc.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.3_693416ac61dc.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.3_693416ac61dc.apk"
     ],
-    "sha256": "0f90c875b831fe052abd8e43e76f9f3428757244ec4885772850b3b002205dc3",
-    "changelog": "新增体检报告：按角色出病/药/判据，结论可一票否决「用神旺就断可成」"
+    "sha256": "693416ac61dc827f3107a4b968607b9fc2b826b70c347c8652ae34768b1cc95f",
+    "changelog": "问题识别改为 AI 优先：AI 自己判断问的是什么事、该看哪一爻，规则只作兜底；界面显示 AI 的理解"
   }
 }
