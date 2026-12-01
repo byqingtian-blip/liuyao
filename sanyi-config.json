@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 16,
-    "versionName": "3.4",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.4_672ed0a0aa2e.apk",
+    "versionCode": 17,
+    "versionName": "3.5",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.5_ac9049c821f0.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.4_672ed0a0aa2e.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.4_672ed0a0aa2e.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.4_672ed0a0aa2e.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.5_ac9049c821f0.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.5_ac9049c821f0.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.5_ac9049c821f0.apk"
     ],
-    "sha256": "672ed0a0aa2ed11ae2911eedc84cf87958f846fa1977077a4a70182417ae9949",
-    "changelog": "多模型会诊（找茬→断案→总结）；接入智谱 GLM（诊断可走免费模型）；原生通道放行智谱域名"
+    "sha256": "ac9049c821f0d07e70aa30cd53bc394a94709d01202aa9c7f415a85dba6d3578",
+    "changelog": "会诊也带上你的自有规则；明确「内核结论 > 用户规则」的优先级，避免两套打架"
   }
 }
