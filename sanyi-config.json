@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 26,
-    "versionName": "4.4",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.4_62d8d45d1e9c.apk",
+    "versionCode": 27,
+    "versionName": "4.5",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.5_b4d4faedf173.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.4_62d8d45d1e9c.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.4_62d8d45d1e9c.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.4_62d8d45d1e9c.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.5_b4d4faedf173.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_4.5_b4d4faedf173.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_4.5_b4d4faedf173.apk"
     ],
-    "sha256": "62d8d45d1e9cd54857c7f5708e88aa5839ad2edb815d534723bfdc718415d3c8",
-    "changelog": "修复：会诊后无法存档；超时设置需重启才生效（改为即时生效、默认120秒）；智谱空返回给出诊断信息"
+    "sha256": "b4d4faedf173301e6543f511cc6aebb4fc87077573b17008071dff928c2e1dfd",
+    "changelog": "会诊改为双模型互备（智谱/DeepSeek 任一失败自动切换）；超时会诊放宽到 120~180 秒"
   }
 }
