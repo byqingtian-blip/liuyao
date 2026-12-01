@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 19,
-    "versionName": "3.7",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.7_4b1457d6e771.apk",
+    "versionCode": 20,
+    "versionName": "3.8",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.8_49a0129f9ab0.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.7_4b1457d6e771.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.7_4b1457d6e771.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.7_4b1457d6e771.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.8_49a0129f9ab0.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.8_49a0129f9ab0.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.8_49a0129f9ab0.apk"
     ],
-    "sha256": "4b1457d6e771b16a2ba503e11e90db91913e566479f682e0c78c5081758df24b",
-    "changelog": "修正面板文案：系统体检仅供参考，AI 独立下结论"
+    "sha256": "49a0129f9ab00487e4359a71ac4037eed433a2a0f2460a953407fe9ca4c3c325",
+    "changelog": "判卦权限可设（严格/可反对须举证）；会诊升级为四轮辩论+合议庭定案；新增错误学习闭环"
   }
 }
