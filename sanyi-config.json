@@ -30,15 +30,15 @@
     }
   ],
   "update": {
-    "versionCode": 13,
-    "versionName": "3.1",
-    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_bc53179fb27f.apk",
+    "versionCode": 14,
+    "versionName": "3.2",
+    "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.2_0f90c875b831.apk",
     "apkUrls": [
-      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_bc53179fb27f.apk",
-      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.1_bc53179fb27f.apk",
-      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.1_bc53179fb27f.apk"
+      "https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.2_0f90c875b831.apk",
+      "https://ghproxy.net/https://raw.githubusercontent.com/byqingtian-blip/liuyao/main/sanyi_3.2_0f90c875b831.apk",
+      "https://cdn.jsdelivr.net/gh/byqingtian-blip/liuyao@main/sanyi_3.2_0f90c875b831.apk"
     ],
-    "sha256": "bc53179fb27ffbeb89b0944c3b52707e6168d1fcfb5cfb3590e0b416ca9021c1",
-    "changelog": "接入卦例检索：AI 回答时参照《增删卜易》同类卦例，并在结果下方列出参考了哪几条"
+    "sha256": "0f90c875b831fe052abd8e43e76f9f3428757244ec4885772850b3b002205dc3",
+    "changelog": "新增体检报告：按角色出病/药/判据，结论可一票否决「用神旺就断可成」"
   }
 }
